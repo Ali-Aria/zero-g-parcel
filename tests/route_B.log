@@ -1,0 +1,64 @@
+Godot Engine v4.5.1.stable.mono.official.f62fdbde1 - https://godotengine.org
+Vulkan 1.4.351 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060 Ti
+
+ERROR: WASAPI: GetBufferSize error
+   at: thread_func (drivers/wasapi/audio_driver_wasapi.cpp:774)
+WARNING: WASAPI: Current output_device invalidated, closing output_device
+   at: thread_func (drivers/wasapi/audio_driver_wasapi.cpp:845)
+PASS  independent cargo drift
+PASS  close pickup
+PASS  remote recovery
+speed at release (0.340776, 0.460047, -6.474738)
+Impact 1 position (1.038537, 0.052023, -13.73007)
+PASS  speed damage, gate stays closed
+speed at release (0.340776, 0.460047, -6.474738)
+Impact 0 position (0.921211, -0.106366, -14.488)
+PASS  packaging failure
+PASS  repacked
+PASS  restart cleared failure
+PASS  gripped 1 at 5.53 / hp=3
+ERROR: WASAPI: GetBufferSize error
+   at: thread_func (drivers/wasapi/audio_driver_wasapi.cpp:774)
+WARNING: WASAPI: Current output_device invalidated, closing output_device
+   at: thread_func (drivers/wasapi/audio_driver_wasapi.cpp:845)
+PASS  gripped 15 at 10.20 / hp=3
+PASS  off-target feeder refused
+PASS  interrupted transfer recalled safely
+PASS  pushed through aperture
+PASS  gripped 16 at 16.56 / hp=3
+PASS  gripped 17 at 20.83 / hp=3
+PASS  gripped 18 at 23.08 / hp=3
+PASS  box crossed aperture and stopped in cradle
+TRANSFER  time=24.06  handoff verified
+PASS  collected same package
+PASS  gripped 19 at 29.09 / hp=3
+PASS  gripped 2 at 34.12 / hp=3
+PASS  gripped 6 at 38.36 / hp=3
+PASS  gripped 7 at 41.90 / hp=3
+PASS  gripped 8 at 45.37 / hp=3
+PASS  gripped 9 at 48.90 / hp=3
+PASS  gripped 10 at 52.40 / hp=3
+PASS  gripped 11 at 55.19 / hp=3
+PASS  gripped 12 at 58.87 / hp=3
+PASS  gripped 20 at 64.38 / hp=3
+PASS  arm collision costs integrity
+PASS  rotor checkpoint keeps damage
+PASS  buffer replaced
+ROTARY  1  t=73.956
+PASS  gripped 21 at 75.20 / hp=3
+PASS  gripped 22 at 79.17 / hp=3
+ROTARY  2  t=81.644
+PASS  gripped 23 at 82.17 / hp=3
+PASS  both rotary checks
+PASS  gripped 13 at 86.03 / hp=3
+PASS  gripped 14 at 89.92 / hp=3
+PASS  arrival is not delivery
+PASS  misalignment rejects latch
+PASS  manual trim with W A Q
+PASS  no clamp or sound before seating
+LATCH  t=94.578  offset=0.000000  roll=0.0000  integrity=3
+PASS  parented to dock before clamp closes
+SIGNED  time=95.167  path=B  hits=1  launches=21  recoveries=2
+REALTIME 99.219 sec  UI 95.167 sec  route B
+PASS  mission success
+PASS  replay clears locks, gates, time and path

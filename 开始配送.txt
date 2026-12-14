@@ -1,0 +1,27 @@
+﻿失重快递 · Zero-G Parcel  |  v1.0.0  |  Windows x64
+
+先把 ZIP 完整解压到一个文件夹，双击 DriftParcel.exe。
+游戏资源已打包，无需安装 Godot、Blender 或 Python。
+请使用支持 Vulkan 的显卡和驱动。若中文显示为方块，请安装 Windows 中文字体。
+
+第一趟配送
+按 Enter 开始，按 F 取件。用鼠标对准 01 号扶手，等菱形变实心后按空格借力。
+接近扶手时按 E 或鼠标左键抓稳。转动视角不会改变漂移方向。
+到 P1 后，把箱子从橙色小窗送过去。沿青色通道走到 P4，再按 F 取回。
+在 02 可以直穿移动货架，也可以沿右侧舱壁绕行。最后到 05 对齐货箱并锁定。
+
+随手查
+空格 / Shift + 空格   借力 / 加速借力
+W A S D               飞行微调，入槽时平移
+右键或 Ctrl            按住刹车
+E 或鼠标左键           抓扶手
+F                     取件、放开、抓回或确认入槽
+B                     拿着箱子抓稳扶手后补满缓冲
+R / T                 救回或重新装箱 / 整关重开
+Q、E                  入槽时左右旋转
+H 或 Esc               暂停并查看帮助
+M / F11               静音 / 全屏
+
+项目与图文攻略  https://github.com/Ali-Aria/zero-g-parcel
+制作提示词      https://github.com/Ali-Aria/zero-g-parcel/blob/main/PROMPTS.md
+引擎与第三方组件的许可声明见 Godot-Notices.txt。

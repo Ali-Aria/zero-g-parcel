@@ -1,0 +1,41 @@
+Godot Engine v4.5.1.stable.mono.official.f62fdbde1 - https://godotengine.org
+Vulkan 1.4.351 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3060 Ti
+
+OPERATOR READY  TAA=true   Scale=1.20000004768372
+0.00  0.04
+IMAGE 1  fps=129.0  mix (dB)=-23.287956237793
+6.95  Enter 0.33 F 0.52 -80,-128 0.2 Space 4.35 E
+IMAGE 2  fps=165.0  mix (dB)=-24.8895244598389
+19.96  81,72 0.36 Space 4.1 E 0.56 108,42
+IMAGE 3  fps=164.0  mix (dB)=-22.8811912536621
+33.07  F 2.15 321,-97 0.26 Space 3.45 E
+IMAGE 4  fps=165.0  mix (dB)=-23.3763046264648
+48.13  -426,51 0.2 Space 3.95 E 0.64 -224,274 0.4 Space 1.78 E
+IMAGE 5  fps=165.0  mix (dB)=-21.7754211425781
+64.78  219,-223
+IMAGE 6  fps=165.0  mix (dB)=-24.6146030426025
+74.89  F 0.38 -187,-116 0.21 Space 4.95 E 0.65 281,121 0.22 Boost 1.84 E
+TRANSFER  time=66.39  handoff verified
+IMAGE 7  fps=165.0  mix (dB)=-26.0759391784668
+91.31  210,14 0.3 Space 3.72 E 0.57 -305,-49 0.3 Boost 1.42 E
+IMAGE 8  fps=165.0  mix (dB)=-25.2552757263184
+105.93  0,-229 0.25 Space 3.1 E 0.72 0,211 0.3 Boost 1.34 E
+IMAGE 9  fps=165.0  mix (dB)=-23.8926982879639
+121.10  0,177 0.28 Space 3.0 E 0.66 0,-180 0.4 Space 2.36 E
+IMAGE 10  fps=165.0  mix (dB)=-24.3208103179932
+135.16  -309,-68 0.3 Space 3.18 E 1.2 187,25 0.3 Boost 2.03 E 0.6 119,41
+IMAGE 11  fps=165.0  mix (dB)=-25.1655578613281
+149.71  Boost 1.86 E
+ROTARY  1  t=140.833
+IMAGE 12  fps=165.0  mix (dB)=-22.9099750518799
+160.18  295,84 0.31 Space 3.43 E 0.6 -304,-78 0.36 Boost 1.77 E
+IMAGE 13  fps=165.0  mix (dB)=-27.5364933013916
+181.52  B 0.38 Boost 1.81 E
+ROTARY  2  t=172.356
+IMAGE 14  fps=165.0  mix (dB)=-23.2781639099121
+190.65  -295,-145 0.24 Space 3.35 E 0.63 450,245 0.23 Space 3.42 E
+IMAGE 15  fps=165.0  mix (dB)=-23.2689552307129
+205.95  Q/0.72 0.25 A/0.97 0.21 W/0.64 0.55 F 1.65
+LATCH  t=198.667  offset=0.000000  roll=0.0000  integrity=3
+SIGNED  time=199.256  path=B  hits=1  launches=21  recoveries=0
+IMAGE 16  fps=165.0  mix (dB)=-11.244535446167
